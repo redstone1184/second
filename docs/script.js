@@ -76,7 +76,7 @@ function addToCart(itemId) {
   if (existing) {
     existing.days += 1;
   } else {
-    cart.push({ id: itemId, days: 1, hours: 0 }); // Default = 1 Day, 0 Hours
+    cart.push({ id: itemId, days: 0, hours: 1 }); // Default = 1 Day, 0 Hours
   }
   updateCartUI();
 }
